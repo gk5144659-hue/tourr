@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourm | Explore World</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Dancing+Script:wght@600&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montez&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- <header class="navbar">
+    <div class="logo">
+      <img src="img/logo.svg.png" alt="logo" class="logo-img">
+    </div>
+    <div class="menu-toggle" id="menuToggle">☰</div>
+    <nav>
+      <ul>
+         <li><a class="active" href="home.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="destination.html">Destination</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="activities.html">Activities</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="btn-book">Request A Quote →</a>
+  </header> -->
+
+<header>
+ <nav class="navbar navbar-expand-lg custom-navbar">
+   <div class="container-fluid">
+    <a class="navbar-brand my-logo" href="#">
+      <img src="img/logo.svg.png" alt="logo" class="logo-img">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="destination.html">Destination</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="services.html">Our Services</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="activities.html">Activities</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="blog.html">Blog</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+   </div>
+</nav>
+</header>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <p class="tagline">Get unforgettable pleasure with us</p>
+      <h1>Explore beauty of<br>the whole world</h1>
+      <div class="buttons">
+        <a href="#" class="btn-primary">Explore Tours &#10145;</a>
+        <a href="#" class="btn-outline">Our Services &#10145;</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="filter-bar">
+    <div class="filter-item">
+      <span class="icon">📍</span>
+      <select>
+        <option>Destination</option>
+      </select>
+    </div>
+
+    <div class="filter-item">
+      <span class="icon">🚴</span>
+      <select>
+        <option>Activity</option>
+      </select>
+    </div>
+
+    <div class="filter-item">
+      <span class="icon">⏱️</span>
+      <select>
+        <option>0 Days - 6 Days</option>
+      </select>
+    </div>
+
+    <div class="filter-item">
+      <span class="icon">💲</span>
+      <select>
+        <option>$200 - $580</option>
+      </select>
+    </div>
+
+    <button class="search-btn">Search</button>
+  </div>
+<section class="cards-section">
+    <div class="cards-container">
+      <span class="place">Wounderful Place for you</span>
+      <h1>Tour Categories</h1>
+    </div>
+    <div class="five-cards">
+      <div class="box1">
+        <img src="img/Container.png" width="200px" alt="img" class="img-r">
+     </div>
+      <div class="box1-content">
+        <h2>Wildlife</h2>
+        <span>see more</span>
+      </div>
+      <div class="box2">
+        <img src="img/travelll.png" width="200px" alt="img">
+      </div>
+      <div class="box2-content">
+        <h2>Walking</h2>
+        <span>see more</span>
+      </div>
+      <div class="box3">
+        <img src="img/shipp.png" width="200px" alt="img">
+      </div>
+      <div class="box3-content">
+        <h2>Cruises</h2>
+        <span>see more</span>
+      </div>
+      <div class="box4">
+        <img src="img/2men.png" width="200px" alt="img">
+      </div>
+      <div class="box4-content">
+        <h2>Hiking</h2>
+        <span>see more</span>
+      </div>
+      <div class="box5">
+        <img src="img/waterr.png" width="200px" alt="img" class="waterr">
+      </div>
+      <div class="box5-content">
+        <h2>Airbird</h2>
+        <span>see more</span>
+      </div>
+    </div>
+  </section>
+  
+  <section class="abc">
+    <img src="img/shape_1.png.png" alt="shape" class="shape-1">
+    <img src="img/shape_2.png.png" alt="shape" class="shape-2">
+    <img src="img/shape_3.png.png" alt="shape" class="shape-3">
+    <img src="img/about_1_1.jpg.png" alt="shape" class="shape-4">
+    <img src="img/about_1_2.jpg.png" alt="shape" class="shape-5">
+    <img src="img/about_1_3.jpg.png" alt="shape" class="shape-6">
+    <h2 class="let">Let's Go Together</h2>
+    <h1 class="plan">Plan Your Trip <br> With us</h1>
+    <div class="plan-2">There are many variations of passages of available but the<br>majority have suffered alteration
+      in some form, by injection<br>hum randomised words which don't look even slightly </div>
+    <div>
+      <img src="img/Background (2).png" alt="background" class="background">
+      <div class="exclusive">
+        <h2>Exclusive Trip</h2>
+        <p>There are many variation of passages<br>of available but the majority.</p>
+      </div>
+      <img src="img/Background (3).png" alt="background" class="background-2">
+      <div class="guide">
+        <h2>Propessinal Guide</h2>
+        <p>There are many variation of passages<br>of available but the majority.</p>
+        <button class="learn">Learn More →</button>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="four">
+    <div class="recommended-text">
+      <h2 class="best">Best Recommended Places</h2>
+      <h2 class="Popular">Popular Destination we offer for all</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. sed do eiusmod tempor<br>incididunt ut labore et
+        dolore magna aliqua.</p>
+    </div>
+
+    <div class="four-img">
+      <div class="a">
+        <img src="img/bag-man.png" alt="bag-man" class="bag-man">
+        <span class="b"><span class="trek">Ghorepani Poon Hill Trek</span><br>&#9673;Bhutan,pokhara<br><span
+            class="doller">$569.00</span>/Person</span>
+        <p class="day">&#x23F0; 5 Days</p>
+        <button class="book-now">Book Now →</button>
+      </div>
+      <div class="a">
+        <img src="img/w-bull.png" alt="w-bull" class="w-bull">
+        <span class="b"><span class="trek">Langtang valley trekking</span> <br>&#9673;Bhutan,pokhara<br><span
+            class="doller">$600.00</span>/Person</span>
+        <p class="day">&#x23F0; 6 Days</p>
+        <button class="book-now">Book Now →</button>
+
+      </div>
+      <div class="a">
+        <img src="img/alone-g.png" alt="alone-g" class="alone-g">
+        <span class="b"><span class="trek">Short Trek around Pokhara</span><br>&#9673;Bhutan,india,tibet<br><span
+            class="doller">$250.00</span>/Person</span>
+        <p class="day">&#x23F0; 6 Days</p>
+        <button class="book-now">Book Now →</button>
+      </div>
+      <div class="a">
+        <img src="img/sky-b.png" alt="sky-b" class="sky-b">
+        <span class="b"><span class="trek">Island Peak Climbing</span><br>&#9673;Nepal,Pokhara,tibet<br><span
+            class="doller">$569.00</span>/Person</span>
+        <p class="day">&#x23F0; 3 Days</p>
+        <button class="book-now">Book Now →</button>
+      </div>
+    </div>
+  </section>
+  <section class="goli">
+    <img src="img/shape_1.png.png" alt="shape" class="shape-11">
+    <img src="img/shape_2.png.png" alt="shape" class="shape-22">
+    <img src="img/shape_3.png.png" alt="shape" class="shape-33">
+    <img src="img/shape_6.png.png" alt="shape" class="shape-55">
+
+    <div class="golu-1">
+      <h2 class="year">12<br>Years Experience</h2>
+      
+    </div>
+
+    <div class="golu-2">
+      <h2 class="persent">97%<br>Retention Rate</h2>
+      
+    </div>
+    <div class="golu-3">
+      <h2 class="Completed">8k<br>Tour Completed</h2>
+      
+    </div>
+    <div class="golu-4">
+      <h2 class="happy">19k<br>Happy Travellers</h2>
+      
+    </div>
+  </section>
+
+  <section class="review">
+    <div class="review-text">
+      <h2 class="testi">Testimonial</h2>
+      <p class="what">What client Say About us</p>
+    </div>
+    <div class="review-box">
+      <div class="review-box1">
+        <img src="img/testi_2.jpg" alt="testi" class="testi-2">
+        <h2 class="rose">Angelina Rose<br><span>Traveller</span></h2>
+        <p class="solar">"Solar panels adom the roof,hamessing renewable energy to power the home and even feed
+          excess insulation and trip-glazed"</p>
+        
+        <div class="star-rating">
+          <input type="radio" id="star5" name="rating" value="5">
+          <label for="star5" title="5 स्टार">★</label>
+          <input type="radio" id="star4" name="rating" value="4">
+          <label for="star4" title="4 स्टार">★</label>
+          <input type="radio" id="star3" name="rating" value="3">
+          <label for="star3" title="3 स्टार">★</label>
+          <input type="radio" id="star2" name="rating" value="2">
+          <label for="star2" title="2 स्टार">★</label>
+          <input type="radio" id="star1" name="rating" value="1">
+          <label for="star1" title="1 स्टार">★</label>
+        </div>
+      </div>
+      <div class="review-box1">
+        <img src="img/testi_2_1.jpg" alt="testi" class="testi-2">
+        <h2 class="rose">Anderw Simon<br><span>Traveller</span></h2>
+        <p class="solar">"A home that perfectiy blends sustainability with luxury until
+          community.I knew it was where i wanted to live."</p>
+        <div class="star-rating">
+          <input type="radio" id="star5" name="rating" value="5">
+          <label for="star5" title="5 स्टार">★</label>
+          <input type="radio" id="star4" name="rating" value="4">
+          <label for="star4" title="4 स्टार">★</label>
+          <input type="radio" id="star3" name="rating" value="3">
+          <label for="star3" title="3 स्टार">★</label>
+          <input type="radio" id="star2" name="rating" value="2">
+          <label for="star2" title="2 स्टार">★</label>
+          <input type="radio" id="star1" name="rating" value="1">
+          <label for="star1" title="1 स्टार">★</label>
+        </div>
+      </div>
+      <div class="review-box1">
+        <img src="img/testi_2_2.jpg" alt="testi" class="testi-2">
+        <h2 class="rose">Anderw Simon<br><span>Traveller</span></h2>
+        <p class="solar">"The home boasts sleek
+          with clean lines and expansive windows.allowing
+          natural light to flood the design principles"</p>
+        
+        <div class="star-rating">
+          <input type="radio" id="star5" name="rating" value="5">
+          <label for="star5" title="5 स्टार">★</label>
+          <input type="radio" id="star4" name="rating" value="4">
+          <label for="star4" title="4 स्टार">★</label>
+          <input type="radio" id="star3" name="rating" value="3">
+          <label for="star3" title="3 स्टार">★</label>
+          <input type="radio" id="star2" name="rating" value="2">
+          <label for="star2" title="2 स्टार">★</label>
+          <input type="radio" id="star1" name="rating" value="1">
+          <label for="star1" title="1 स्टार">★</label>
+        </div>
+      </div>
+    </div>
+  </section>
+  <img src="img/Container (6).png" alt="container6" class="container6">
+
+  <section class="blue-bg">
+    <div class="blue">
+      <p class="blue-text">About Us Restaurant</p>
+      <h2>News & Articles Form Tourms</h2>
+    </div>
+    <button class="see" onclick="window.location.href='artical.html'">See More Article →</button>
+    <img src="img/shape_1.png.png" alt="latu" class="latu1">
+    <img src="img/shape_2.png.png" alt="latu" class="latu2">
+    <img src="img/shape_3.png.png" alt="latu" class="latu3">
+    <div class="three-box">
+      <div class="three-1">
+        <img src="img/samuder.png" alt="samuger" class="samuder">
+        <div class="three-text">
+          <span class="date">Jul 10,2024 | 3 Min Read</span>
+          <p class="mind">Enrich Your Mind Envision Your<br>Future Education for Success</p>
+          <button class="read-more" onclick="window.location.href='read.html'">Read More →</button>
+        </div>
+      </div>
+      <div class="three-1">
+        <img src="img/pariwar.png" alt="samuger" class="samuder">
+        <div class="three-text">
+          <span class="date">Jul 10,2024 | 3 Min Read</span>
+          <p class="mind">Exploring The Green Spaces Of<br>Realar Residence Harmony with</p>
+          <button class="read-more" onclick="window.location.href='read1.html'">Read More →</button>
+        </div>
+      </div>
+      <div class="three-1">
+        <img src="img/friend-s.png" alt="samuger" class="samuder">
+        <div class="three-text">
+          <span class="date">Jul 10,2024 | 3 Min Read</span>
+          <p class="mind">Living sustainability:A day in the life<br>alrealar residence</p>
+          <button class="read-more" onclick="window.location.href='read2.html'">Read More →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter-section">
+    <div class="newsletter-content">
+      <h2 class="newsletter-title">Get Updated The Latest Newsletter</h2>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your Email">
+        <form action="submit.html" method="get"><button class="subscribe-button"> Subscribe Now <i class="fa-solid fa-paper-plane"></i></button></form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+
+      <div class="footer-column tours-info">
+        <div class="logo-box">
+          <img src="img/logo.svg fill.png" alt="Tours Logo" class="footer-logo">
+        </div>
+        <p>Rapidiously myocoordinate cross-platform intellectual capital model. Appropriately create interactive
+          infrastructures</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column quick-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Tour Guide</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column get-in-touch">
+        <h3>Get In Touch</h3>
+        <ul>
+          <li><a href="#"><i class="fas fa-phone-alt"></i> +01 234 567 890<br>+09 999 999 999</a></li>
+          <li><a href="#"><i class="fas fa-envelope"></i> mailinfo00@tours.com<br>support24@tours.com</a></li>
+          <li><a href="#"><i class="fas fa-map-marker-alt"></i> 789 Inner Lane, Holy park, California, USA</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column instagram-post">
+        <h3>Instagram Post</h3>
+        <div class="insta-grid">
+          <img src="img/Container (7).png" alt="Instagram Image 1"> <img src="img/gallery_1_2.jpg.png"
+            alt="Instagram Image 2">
+          <img src="img/Container (8).png" alt="Instagram Image 3">
+          <img src="img/Container (9).png" alt="Instagram Image 4">
+          <img src="img/Container (10).png" alt="Instagram Image 5">
+          <img src="img/Container (11).png" alt="Instagram Image 6">
+        </div>
+      </div>
+    </div>
+  </footer>
+    <h2 class="accept">We Accept</h2>
+    <p class="copyright">@copyright 2025 Tours. All Rights Reserved.</p>
+    <div class="foot-img">
+      <img src="img/cards.png.png" alt="cards" class="card-s">
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+            const toggle = document.querySelector('.menu-toggle');
+            const nav = document.querySelector('nav');
+
+            toggle.addEventListener('click', () => {
+                nav.classList.toggle('active');
+                toggle.textContent = nav.classList.contains('active') ? '✖' : '☰';
+            });
+</script>
+</body>
+
+</html>

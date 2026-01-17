@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services</title>
+  <link rel="stylesheet" href="services.css">
+</head>
+
+<body>
+<a class="active" href="services.html"></a>
+
+<section class="services-section">
+    <h2 class="service-title">Our Services</h2>
+
+    <div class="services-container">
+
+        <div class="service-box fade">
+            <i class="icon">✈️</i>
+            <h3>Flight Booking</h3>
+            <p>Best deals on domestic & international flight tickets.</p>
+        </div>
+
+        <div class="service-box fade">
+            <i class="icon">🏨</i>
+            <h3>Hotel Reservation</h3>
+            <p>Top-rated hotels & resorts with budget-friendly prices.</p>
+        </div>
+
+        <div class="service-box fade">
+            <i class="icon">🚗</i>
+            <h3>Car Rentals</h3>
+            <p>Comfortable and affordable rental cars anytime.</p>
+        </div>
+
+        <div class="service-box fade">
+            <i class="icon">🌍</i>
+            <h3>Tour Packages</h3>
+            <p>Customized travel plans and holiday packages.</p>
+        </div>
+
+        <div class="service-box fade">
+            <i class="icon">🧭</i>
+            <h3>Adventure Trips</h3>
+            <p>Trekking, camping, and adventure activities.</p>
+        </div>
+
+        <div class="service-box fade">
+            <i class="icon">📸</i>
+            <h3>Travel Photography</h3>
+            <p>Capture your moments with our professional photographers.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="services-section2">
+
+    <div class="services-container2">
+        <div class="service-box1">
+            <i class="icon">🛂</i>
+            <h3>Visa Assistance</h3>
+            <p>Complete support for tourist visas, documentation & appointments.</p>
+        </div>
+
+        <div class="service-box1">
+            <i class="icon">🛡️</i>
+            <h3>Travel Insurance</h3>
+            <p>Secure your trip with medical, luggage & cancellation cover.</p>
+        </div>
+
+
+        <div class="service-box1">
+            <i class="icon">⛰️</i>
+            <h3>Adventure Activities</h3>
+            <p>Experience thrilling adventures like trekking, rafting & paragliding.</p>
+        </div>
+
+      
+        <div class="service-box1">
+            <i class="icon">📸</i>
+            <h3>Photography & Videography</h3>
+            <p>Capture your travel memories with pro photographers & drone shots.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<script>
+      const boxes = document.querySelectorAll('.fade');
+
+    const showBoxes = () => {
+        const triggerBottom = window.innerHeight / 1.2;
+
+        boxes.forEach(box => {
+            const boxTop = box.getBoundingClientRect().top;
+
+            if (boxTop < triggerBottom) {
+                box.classList.add('show');
+            }
+        });
+    };
+
+    window.addEventListener('scroll', showBoxes);
+    showBoxes();
+  </script>
+  
+</body>
+</html>

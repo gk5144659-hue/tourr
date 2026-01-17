@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         h2,h1,p{
+            align-items: center;
+            color: cornflowerblue;
+            display: flex;
+            justify-content: center;
+            font-size: xxx-large;
+         }
+
+         body{
+            margin:0;
+            height: 100vh;
+            overflow: hidden;
+            background: #f8f8f8;
+            font-family: Arial, Helvetica, sans-serif;
+         }
+
+         .budget-box {
+            text-align: center;
+            padding-top: 40px;
+            font-size: 40px;
+            font-weight: bold;
+}
+
+          .flowers span {
+            position: absolute;
+            top: -50px;
+            font-size: 25px;
+            animation: fall linear infinite;
+            color: pink;
+          }
+
+          @keyframes fall{
+            0%{transform:translateY(0)rotate(0deg);
+            opacity: 1;}
+
+            100% {
+            transform: translateY(100vh) rotate(360deg);
+            opacity: 0;
+            }
+          }
+    </style>
+</head>
+<body>
+    <h2>💝💝💝</h2>
+    <h1>Thank You!</h1>
+<p>Humare yha asa hi hota hai.</p>
+
+<div class="budget-box"></div>
+<div class="flowers"></div>
+
+<script>
+    function createFlower(){
+        const flower = document.createElement("span");
+        flower.innerHTML = "🌸";
+        flower.style.left =Math.random() * window.innerWidth + "px";
+        flower.style.animationDuration = 3 + Math.random() * 3 + "s";
+        document.querySelector(".flowers").appendChild(flower);
+
+        setTimeout(() => {
+            flower.remove();
+        }, 5000);
+    }
+
+    setInterval(createFlower,300);
+</script>
+</body>
+</html>
